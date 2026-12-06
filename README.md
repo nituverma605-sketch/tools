@@ -1,66 +1,55 @@
-# Extra Plays — Ethical Hacking & Cybersecurity Toolkit
+# Extra Plays — Cybersecurity Learning Portal
 
-A curated, beginner-friendly reference to widely used cybersecurity tools, organized by purpose with links to official documentation and learning resources.
+<p align="center">
+  <strong>Learn · Practice · Defend</strong><br>
+  A dark-themed, beginner-friendly cybersecurity learning portal and curated tool reference.
+</p>
 
-> **Use responsibly:** This repository is for education, defensive security, and assessments you are explicitly authorized to perform. Only test systems you own or have written permission to assess. Do not use these tools to access, disrupt, monitor, or collect data from other people or systems without authorization.
+<p align="center">
+  <img alt="License" src="https://img.shields.io/github/license/nituverma605-sketch/tools">
+  <img alt="Last commit" src="https://img.shields.io/github/last-commit/nituverma605-sketch/tools">
+  <img alt="Repository size" src="https://img.shields.io/github/repo-size/nituverma605-sketch/tools">
+  <img alt="Issues" src="https://img.shields.io/github/issues/nituverma605-sketch/tools">
+</p>
 
-## Project goals
+> **Responsible use:** This project is for education, defensive security, and assessments you are explicitly authorized to perform. Only test systems you own or have written permission to assess. Public accessibility is not authorization.
 
-- Organize common security tools by category.
-- Explain each tool's role at a high level.
-- Link to official project documentation.
-- Encourage safe labs, responsible disclosure, and good security habits.
-- Keep the catalog maintainable as tools and documentation change.
+## 🌐 Open the portal
+
+- **Website:** Enable GitHub Pages in repository Settings → Pages → Source: GitHub Actions. The included workflow deploys the static site on pushes to `main`.
+- **Source:** [Browse this repository](https://github.com/nituverma605-sketch/tools)
+
+## Explore
+
+| Section | Description |
+|---|---|
+| [Cybersecurity portal](index.html) | Dark-themed homepage with searchable tool directory |
+| [Documentation hub](docs/index.md) | All learning notes and guides |
+| [Tool catalog](docs/TOOL-CATALOG.md) | Overview of the curated toolkit |
+| [Individual tool guides](docs/tools/) | Purpose, safe use, prerequisites, and official docs |
+| [Installation guide](docs/INSTALLATION-GUIDE.md) | Safe beginner installation practices |
+| [Linux learning path](docs/LINUX-LEARNING.md) | Linux foundations for security learners |
+| [Networking fundamentals](docs/NETWORKING-FUNDAMENTALS.md) | Core networking concepts |
+| [Cybersecurity glossary](docs/CYBERSECURITY-GLOSSARY.md) | Common security terminology |
+| [Safe practice lab](docs/SAFE-PRACTICE-LAB.md) | Build a contained learning environment |
+
+## Learning roadmap
+
+1. Networking fundamentals and internet protocols.
+2. Linux basics, users, permissions, services, and logs.
+3. Security principles: confidentiality, integrity, availability, and least privilege.
+4. Defensive asset inventory and vulnerability management.
+5. Web application security using purpose-built training labs.
+6. Documentation, remediation, and responsible disclosure.
 
 ## Tool categories
 
-| Category | Examples | What the category covers |
-|---|---|---|
-| Reconnaissance & asset discovery | Nmap, theHarvester, Recon-ng, Shodan | Understanding an authorized asset inventory and publicly exposed information |
-| Vulnerability assessment | Greenbone/OpenVAS, Nuclei, Nikto | Identifying and documenting potential security weaknesses |
-| Web application security | Burp Suite Community, OWASP ZAP | Reviewing web application security in owned or permitted test environments |
-| Network analysis | Wireshark | Understanding network traffic and troubleshooting |
-| Password-audit utilities | Hashcat, John the Ripper | Auditing password strength using approved test data |
-| Wireless security | Aircrack-ng, Kismet | Assessing wireless configurations on networks you administer or are authorized to test |
-| Active Directory assessment | BloodHound Community Edition | Understanding identity relationships and exposure in an authorized directory environment |
-| Reverse engineering | Ghidra, radare2 | Analyzing software and understanding program behavior |
-| Security testing frameworks | Metasploit Framework | Validating security controls in isolated, authorized labs |
+Reconnaissance · Vulnerability assessment · Web application security · Network analysis · Password auditing · Wireless security · Identity security · Reverse engineering · Security validation.
 
-See **[docs/TOOL-CATALOG.md](docs/TOOL-CATALOG.md)** for the catalog and documentation links.
+## Contributing and safety
 
-## Suggested repository structure
-
-```text
-tools/
-├── README.md
-├── LICENSE
-├── SECURITY.md
-├── CONTRIBUTING.md
-└── docs/
-    └── TOOL-CATALOG.md
-```
-
-## Learning path
-
-1. Learn networking fundamentals: IP addresses, DNS, ports, protocols, and HTTP.
-2. Learn Linux and command-line basics.
-3. Practice traffic analysis and asset inventory in your own lab.
-4. Study common vulnerability classes and secure configuration.
-5. Learn web security using intentionally vulnerable training applications.
-6. Write clear findings and remediation recommendations.
-
-## Safe practice environments
-
-Use intentionally vulnerable applications and training environments designed for security education. Keep practice systems isolated and never use public targets unless you have explicit permission and a defined scope.
-
-## Contributing
-
-Suggestions and corrections are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request.
-
-## Security and responsible use
-
-Read [SECURITY.md](SECURITY.md) for the project's responsible-use and vulnerability-reporting guidance.
+Read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting improvements and [SECURITY.md](SECURITY.md) for responsible-use guidance. Never commit passwords, API keys, access tokens, private keys, or personal data.
 
 ## Disclaimer
 
-This repository is an educational reference. Listing a tool does not imply endorsement of misuse or permission to test any target. You are responsible for complying with applicable laws, contracts, and rules of engagement.
+Listing a tool does not imply endorsement of misuse or permission to test any target. Follow applicable laws, licenses, contracts, platform terms, and rules of engagement.
