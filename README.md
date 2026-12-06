@@ -1,65 +1,66 @@
-# tools
+# Extra Plays — Ethical Hacking & Cybersecurity Toolkit
 
-## Reconnaissance
+A curated, beginner-friendly reference to widely used cybersecurity tools, organized by purpose with links to official documentation and learning resources.
 
-- Nmap
-- theHarvester
-- Recon-ng
-- Shodan (free tier)
+> **Use responsibly:** This repository is for education, defensive security, and assessments you are explicitly authorized to perform. Only test systems you own or have written permission to assess. Do not use these tools to access, disrupt, monitor, or collect data from other people or systems without authorization.
 
-Source: [EC-Council Ethical Hacking Tools](https://www.eccouncil.org/cybersecurity-exchange/ethical-hacking/best-ethical-hacking-tools/)
+## Project goals
 
-## Vulnerability scanning
+- Organize common security tools by category.
+- Explain each tool's role at a high level.
+- Link to official project documentation.
+- Encourage safe labs, responsible disclosure, and good security habits.
+- Keep the catalog maintainable as tools and documentation change.
 
-- OpenVAS
-- Nuclei
-- Nikto
+## Tool categories
 
-Source: [EC-Council Ethical Hacking Tools](https://www.eccouncil.org/cybersecurity-exchange/ethical-hacking/best-ethical-hacking-tools/)
+| Category | Examples | What the category covers |
+|---|---|---|
+| Reconnaissance & asset discovery | Nmap, theHarvester, Recon-ng, Shodan | Understanding an authorized asset inventory and publicly exposed information |
+| Vulnerability assessment | Greenbone/OpenVAS, Nuclei, Nikto | Identifying and documenting potential security weaknesses |
+| Web application security | Burp Suite Community, OWASP ZAP | Reviewing web application security in owned or permitted test environments |
+| Network analysis | Wireshark | Understanding network traffic and troubleshooting |
+| Password-audit utilities | Hashcat, John the Ripper | Auditing password strength using approved test data |
+| Wireless security | Aircrack-ng, Kismet | Assessing wireless configurations on networks you administer or are authorized to test |
+| Active Directory assessment | BloodHound Community Edition | Understanding identity relationships and exposure in an authorized directory environment |
+| Reverse engineering | Ghidra, radare2 | Analyzing software and understanding program behavior |
+| Security testing frameworks | Metasploit Framework | Validating security controls in isolated, authorized labs |
 
-## Exploitation
+See **[docs/TOOL-CATALOG.md](docs/TOOL-CATALOG.md)** for the catalog and documentation links.
 
-- Metasploit Framework or Community
-- sqlmap
+## Suggested repository structure
 
-Sources: [EC-Council Ethical Hacking Tools](https://www.eccouncil.org/cybersecurity-exchange/ethical-hacking/best-ethical-hacking-tools/), [EC-Council Ethical Hacking Tools (sqlmap)](https://www.eccouncil.org/cybersecurity-exchange/ethical-hacking/best-ethical-hacking-tools/)
+```text
+tools/
+├── README.md
+├── LICENSE
+├── SECURITY.md
+├── CONTRIBUTING.md
+└── docs/
+    └── TOOL-CATALOG.md
+```
 
-## Web app testing
+## Learning path
 
-- Burp Suite Community
-- OWASP ZAP
+1. Learn networking fundamentals: IP addresses, DNS, ports, protocols, and HTTP.
+2. Learn Linux and command-line basics.
+3. Practice traffic analysis and asset inventory in your own lab.
+4. Study common vulnerability classes and secure configuration.
+5. Learn web security using intentionally vulnerable training applications.
+6. Write clear findings and remediation recommendations.
 
-Source: [EC-Council Ethical Hacking Tools](https://www.eccouncil.org/cybersecurity-exchange/ethical-hacking/best-ethical-hacking-tools/)
+## Safe practice environments
 
-## Password and hash testing
+Use intentionally vulnerable applications and training environments designed for security education. Keep practice systems isolated and never use public targets unless you have explicit permission and a defined scope.
 
-- Hashcat
-- John the Ripper
-- Hydra
+## Contributing
 
-Source: [EC-Council Ethical Hacking Tools](https://www.eccouncil.org/cybersecurity-exchange/ethical-hacking/best-ethical-hacking-tools/)
+Suggestions and corrections are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request.
 
-## Wireless
+## Security and responsible use
 
-- Aircrack-ng
-- Wifite
-- Kismet
+Read [SECURITY.md](SECURITY.md) for the project's responsible-use and vulnerability-reporting guidance.
 
-Source: [EC-Council Ethical Hacking Tools](https://www.eccouncil.org/cybersecurity-exchange/ethical-hacking/best-ethical-hacking-tools/)
+## Disclaimer
 
-## Network analysis
-
-- Wireshark
-
-Source: [Black Duck — Top 10 Free Hacking Tools for Penetration Testers](https://www.blackduck.com/blog/top-10-free-hacking-tools-for-penetration-testers.html)
-
-## Active Directory
-
-- BloodHound Community Edition
-
-Source: [Black Duck — Top 10 Free Hacking Tools for Penetration Testers](https://www.blackduck.com/blog/top-10-free-hacking-tools-for-penetration-testers.html)
-
-## Reverse engineering
-
-- Ghidra
-- Radare2
+This repository is an educational reference. Listing a tool does not imply endorsement of misuse or permission to test any target. You are responsible for complying with applicable laws, contracts, and rules of engagement.
