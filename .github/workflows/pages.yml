@@ -1,34 +1,56 @@
-name: Deploy Extra Plays portal to GitHub Pages
+name: Deploy Extra Plays portal
 
 on:
   push:
     branches: ["main"]
   workflow_dispatch:
 
+# This workflow publishes the static site to the gh-pages branch.
+# In Settings > Pages, select "Deploy from a branch", branch "gh-pages", folder "/ (root)".
 permissions:
-  contents: read
-  pages: write
-  id-token: write
+  contents: write
 
 concurrency:
-  group: "pages"
+  group: extra-plays-pages
   cancel-in-progress: true
 
 jobs:
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  publish:
+    name: Validate and publish static website
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
+      - name: Checkout source
         uses: actions/checkout@v4
-      - name: Configure Pages
-        uses: actions/configure-pages@v5
-      - name: Upload static site
-        uses: actions/upload-pages-artifact@v3
+
+      - name: Validate required portal files
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -f index.html
+          test -f assets/style.css
+          test -f assets/app.js
+          test -f docs/index.md
+          test -f .nojekyll
+          echo "Portal files found."
+
+      - name: Validate HTML entry point
+        shell: bash
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          html = Path("index.html").read_text(encoding="utf-8")
+          required = ['id="toolGrid"', 'assets/style.css', 'assets/app.js', 'id="learn"', 'id="labs"']
+          missing = [item for item in required if item not in html]
+          if missing:
+              raise SystemExit("Missing expected portal markup: " + ", ".join(missing))
+          print("Portal HTML validation passed.")
+          PY
+
+      - name: Publish to gh-pages branch
+        uses: peaceiris/actions-gh-pages@v4
         with:
-          path: .
-      - name: Deploy
-        id: deployment
-        uses: actions/deploy-pages@v4
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_branch: gh-pages
+          publish_dir: .
+          force_orphan: true
+          exclude_assets: ".github, .gitignore"
